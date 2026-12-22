@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Otomatik Saksı Sulama Sistemi — Patalena</title>
+  <meta name="description" content="Ekin Ön Kuluçka Merkezi Girişimcilik Proje Yarışması projesi: Arduino, C# ve Android tabanlı otomatik saksı sulama sistemi." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪴</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header class="site-header" id="top">
+    <div class="container nav-row">
+      <a class="brand" href="#top" aria-label="Ana sayfa">
+        <span class="brand-mark">🪴</span>
+        <span class="brand-text">Patalena<span class="brand-dot">.</span></span>
+      </a>
+      <nav class="site-nav" id="siteNav" aria-label="Ana menü">
+        <a href="#ozet">Özet</a>
+        <a href="#yontem">Nasıl Çalışır</a>
+        <a href="#ozgunluk">Özgünlük</a>
+        <a href="#pazar">Pazar</a>
+        <a href="#ekip">Ekip</a>
+        <a href="#ekin">Ekin Ön Kuluçka</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Menüyü aç/kapat" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="blob blob-a"></div>
+        <div class="blob blob-b"></div>
+      </div>
+      <div class="container hero-inner">
+        <p class="eyebrow reveal">Ekin Ön Kuluçka Merkezi · Girişimcilik Proje Yarışması</p>
+        <h1 class="reveal">Otomatik <span class="grad">Saksı Sulama</span> Sistemi</h1>
+        <p class="lead reveal">
+          En az 10 saksının sulama zaman ve sürelerini 4 farklı saksı tipine göre
+          programlayabilen; bilgisayar ve mobil cihazdan kontrol edilebilen,
+          Arduino tabanlı akıllı sulama çözümü.
+        </p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="#yontem">Sistemi Keşfet</a>
+          <a class="btn btn-ghost" href="#ekin">Yarışma Süreci</a>
+        </div>
+        <ul class="hero-stats reveal" role="list">
+          <li><strong>10+</strong><span>saksı desteği</span></li>
+          <li><strong>4</strong><span>saksı tipi profili</span></li>
+          <li><strong>2/gün – 1/hafta</strong><span>programlanabilir aralık</span></li>
+          <li><strong>Uzaktan</strong><span>PC &amp; mobil kontrol</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ÖZET -->
+    <section class="section" id="ozet">
+      <div class="container grid-2">
+        <div class="reveal">
+          <p class="section-eyebrow">Proje Özeti</p>
+          <h2>Sulama rutininizi siz programlayın, sistem halletsin</h2>
+        </div>
+        <div class="prose reveal">
+          <p>
+            Sistem, en az 10 saksının günde iki kereden haftada bir kereye kadar
+            farklı sulama zaman ve sürelerini 4 farklı saksı tipi için
+            karşılayabilecek şekilde programlanacaktır.
+          </p>
+          <p>
+            Kullanıcı saksıların sulama zaman ve sürelerini bir program aracılığı
+            ile bilgisayar üzerinden ya da Android tabanlı bir uygulama ile mobil
+            cihazlar aracılığı ile gerçekleştirebilecektir.
+          </p>
+          <div class="chips">
+            <span class="chip">Otomatik Sulama</span>
+            <span class="chip">Bilgisayar Kontrolü</span>
+            <span class="chip">Mobil Uygulama</span>
+            <span class="chip">Geliştirilebilirlik</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- YÖNTEM -->
+    <section class="section section-alt" id="yontem">
+      <div class="container">
+        <p class="section-eyebrow reveal">Projenin Yöntemi</p>
+        <h2 class="reveal">Sistem nasıl çalışır?</h2>
+        <p class="section-lead reveal">
+          Kullanıcı arayüzünden solenoid vanaya kadar uzanan uçtan uca bir donanım–yazılım mimarisi.
+        </p>
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card-icon">🖥️</div>
+            <h3>Masaüstü Arayüz</h3>
+            <p>Kullanıcının veri girişi için <strong>C#</strong> ve <strong>Visual Studio</strong> ile hazırlanan arayüz.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">📱</div>
+            <h3>Android Uygulaması</h3>
+            <p>Mobil cihazlardan uzaktan erişim ve zamanlama girişi için Android ortamında geliştirilen uygulama arayüzü.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">⚡</div>
+            <h3>Arduino + RTC</h3>
+            <p>Girdiği verileri tutan ve zamanlayıcı işlevini gören Arduino; gerçek zaman bilgisi için <strong>RTC devresi</strong>. Yüksek geliştirilebilirliği nedeniyle Arduino tercih edildi.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">🌊</div>
+            <h3>Su Seviye Sensörü</h3>
+            <p>Kaynaktaki su seviyesini ölçerek sistemin susuz çalışmasını engelleyen sensör.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">🚰</div>
+            <h3>Pompa &amp; Tesisat</h3>
+            <p>Kaynaktan su temin sistemi, su pompası ve dağıtım boru tesisatı.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card-icon">🔧</div>
+            <h3>Solenoid Vanalar</h3>
+            <p>Zamanlayıcıdan gelen elektrik sinyalleriyle hareket edebildiği için her saksının vanasında solenoid valf kullanıldı.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ÖZGÜNLÜK -->
+    <section class="section" id="ozgunluk">
+      <div class="container grid-2">
+        <div class="reveal">
+          <p class="section-eyebrow">Özgünlük</p>
+          <h2>Bilgisayar ve mobil destekli kontrol sektör için yeni bir adım</h2>
+        </div>
+        <div class="prose reveal">
+          <p>
+            Proje, var olan otomatik sulama sistemlerini ev ortamı için
+            kullanıcıya sunmaktadır. Bilgisayar ve mobil cihazlar ile kontrol
+            edilebilir olması sektör için yeni bir adımdır.
+          </p>
+          <ul class="ticks">
+            <li>Sistem geliştirildikten sonra yalnızca ev ortamıyla sınırlı kalmaz.</li>
+            <li>Seralara, tarla ve bahçe gibi daha büyük alanlara rahatlıkla uyarlanabilir.</li>
+            <li>Uzaktan kontrol özelliği ile tarım ve seracılık faaliyetlerinde öne çıkabilir.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAZAR -->
+    <section class="section section-alt" id="pazar">
+      <div class="container grid-2">
+        <div class="reveal">
+          <p class="section-eyebrow">Pazar</p>
+          <h2>Önce evler, sonra seralar ve tarım bölgeleri</h2>
+        </div>
+        <div class="prose reveal">
+          <p>
+            Ürün, öncelikle ev ortamı; daha sonraki aşamalarda ise her türlü
+            sulama alanı, seralar ve tarım bölgeleri için pazara sunulabilir.
+            Bu tarz ürünler ilgili pazarlarda mevcut; ancak projemizin bilgisayar
+            ve mobil cihaz destekli olması kullanıcıya büyük kolaylık
+            sağlayacağından pazarda fark yaratabilir.
+          </p>
+          <p>
+            Ürün aracılığı ile kullanıcı evindeki saksıları rahatlıkla uzaktan
+            sulayabilir. Geliştirildiği takdirde tarım sektöründe ve seracılık
+            faaliyetlerinde de uzaktan kontrol özelliği ile ilgili pazarda öne
+            çıkabilir.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EKİP -->
+    <section class="section" id="ekip">
+      <div class="container">
+        <p class="section-eyebrow reveal">Ekip</p>
+        <h2 class="reveal">Projeyi geliştiren</h2>
+        <div class="team reveal">
+          <article class="team-card">
+            <div class="avatar" aria-hidden="true">EŞK</div>
+            <h3>Emin Serkut KAYA</h3>
+            <p class="team-role">Proje Sahibi &amp; Geliştirici</p>
+            <p class="team-school">Başkent Üniversitesi · Elektrik Elektronik Mühendisliği</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EKİN -->
+    <section class="section section-alt" id="ekin">
+      <div class="container grid-2 grid-2-img">
+        <figure class="figure reveal">
+          <img src="assets/ekin-brosub.jpg" alt="Başkent Üniversitesi Ekin Ön Kuluçka Merkezi süreç broşürü" loading="lazy" />
+          <figcaption>Başkent Üniversitesi · Ekin Ön Kuluçka Merkezi süreç broşürü</figcaption>
+        </figure>
+        <div class="reveal">
+          <p class="section-eyebrow">Ekin Ön Kuluçka Merkezi</p>
+          <h2>Başvuru kabul süreci</h2>
+          <p class="section-lead">
+            Bu proje, Başkent Üniversitesi Ekin Ön Kuluçka Merkezi'nin girişimcilik proje
+            yarışması başvuru süreci kapsamında hazırlanmıştır.
+          </p>
+          <ol class="steps">
+            <li>Girişimcilik Proje Yarışması başvurusu ve ön kuluçka kabulü</li>
+            <li>Proje planı yazımı, eğitimler (maliyet, yönetim, pazarlama)</li>
+            <li>Mentorluk, networking ve yatırımcı sunumları</li>
+            <li>İş modeli geliştirme, mezuniyet ve kuluçka → Teknopark</li>
+          </ol>
+          <a class="btn btn-ghost" href="https://ekin.baskent.edu.tr" target="_blank" rel="noopener">ekin.baskent.edu.tr ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div>
+        <p class="brand-text footer-brand">Patalena<span class="brand-dot">.</span></p>
+        <p>Otomatik Saksı Sulama Sistemi · Ekin Ön Kuluçka Merkezi Girişimcilik Proje Yarışması başvuru projesi.</p>
+      </div>
+      <div class="footer-meta">
+        <p>Başkent Üniversitesi · Ekin Ön Kuluçka Merkezi</p>
+        <p>Bağlıca Kampüsü, 06810 Etimesgut / ANKARA</p>
+        <p>© <span id="year"></span> Patalena</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
